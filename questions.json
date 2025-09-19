@@ -1,0 +1,172 @@
+{
+  "heading": "Articles",
+  "topics": [
+    {
+      "heading": "Articles",
+      "questions":[
+  {
+    "questionNo": 1,
+    "question": "We use \"an\" before words like \"university\" and \"European\".",
+    "options": ["True", "False"],
+    "answer": 1
+  },
+  {
+    "questionNo": 2,
+    "question": "I saw ____ one-eyed cat yesterday.",
+    "options": ["a", "an"],
+    "answer": 0
+  },
+  {
+    "questionNo": 3,
+    "question": "Fill in the blank:<br> \"____ British drink a lot of tea.\"",
+    "options": ["A", "An", "The"],
+    "answer": 2
+  },
+  {
+    "questionNo": 4,
+    "question": "____ Himalayas are the highest mountain range in the world.",
+    "options": ["A", "The"],
+    "answer": 1
+  },
+  {
+    "questionNo": 5,
+    "question": "Which is correct?<br> \"I saw ____ UFO in ____ sky last night.\"",
+    "options": ["a, a", "a, the", "the, a"],
+    "answer": 1
+  },
+  {
+    "questionNo": 6,
+    "question": "\"The\" can be used to talk about things in general, like \"The elephant is a large mammal.\"",
+    "options": ["True", "False"],
+    "answer": 0
+  },
+  {
+    "questionNo": 7,
+    "question": "____ United Kingdom consists of four countries.",
+    "options": ["A", "The"],
+    "answer": 1
+  },
+  {
+    "questionNo": 8,
+    "question": "She's ____ NFL player.",
+    "options": ["a", "an"],
+    "answer": 1
+  },
+  {
+    "questionNo": 9,
+    "question": "We use \"the\" before superlatives, like \"the best\" or \"the most beautiful\".",
+    "options": ["True", "False"],
+    "answer": 0
+  },
+  {
+    "questionNo": 10,
+    "question": "Choose the correct option:<br> \"____ honesty is ____ best policy.\"",
+    "options": ["An, the", "-, the", "The, a", "-, a"],
+    "answer": 1
+  },
+  {
+    "questionNo": 11,
+    "question": "Choose the correct article:<br> \"She's ____ heir to the throne.\"",
+    "options": ["a", "an", "the"],
+    "answer": 1
+  },
+  {
+    "questionNo": 12,
+    "question": "Which is correct?<br> \"____ hour and ____ half ago, I was at the store.\"",
+    "options": ["An, a", "A, an", "The, the"],
+    "answer": 0
+  },
+  {
+    "questionNo": 13,
+    "question": "Which article fits here?<br> \"I saw ____ most amazing sunset yesterday.\"",
+    "options": ["a", "an", "the"],
+    "answer": 2
+  },
+  {
+    "questionNo": 14,
+    "question": "Which sentence uses articles correctly?",
+    "options": [
+      "The water is essential for the life.",
+      "Water is essential for life.",
+      "A water is essential for a life.",
+      "The water is essential for life."
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 15,
+    "question": "Choose the correct article:<br> \"____ Swiss are known for their chocolates.\"",
+    "options": ["A", "An", "The"],
+    "answer": 2
+  },
+  {
+    "questionNo": 16,
+    "question": "Choose the correct option:<br> \"I saw ____ cat chasing ____ mice in ____ garden.\"",
+    "options": ["a, -, the", "the, -, a", "a, the, -", "the, -, the"],
+    "answer": 0
+  },
+  {
+    "questionNo": 17,
+    "question": "Fill in the blanks:<br> \"She has ____ experience in ____ marketing and ____ sales.\"",
+    "options": ["an, -, -", "-, -, -", "the, the, the", "-, the, the"],
+    "answer": 1
+  },
+  {
+    "questionNo": 18,
+    "question": "Fill in the blanks:<br> \"In ____ modern world, ____ technology plays ____ crucial role.\"",
+    "options": ["the, -, a", "a, the, the", "the, -, the", "-, -, a"],
+    "answer": 0
+  },
+  {
+    "questionNo": 19,
+    "question": "Which sentence uses articles correctly?",
+    "options": [
+      "The happiness is key to the successful life.",
+      "Happiness is key to successful life.",
+      "A happiness is key to a successful life.",
+      "Happiness is key to a successful life."
+    ],
+    "answer": 3
+  },
+  {
+    "questionNo": 20,
+    "question": "Which sentence is correct?",
+    "options": [
+      "I prefer tea over a coffee.",
+      "I prefer an tea over the coffee.",
+      "I prefer tea over coffee.",
+      "I prefer a tea over an coffee."
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 21,
+    "question": "Choose the correct option:<br> \"____ knowledge is power, but ____ wisdom is knowing how to use it.\"",
+    "options": ["The, the", "-, -", "A, the", "The, a"],
+    "answer": 1
+  },
+  {
+    "questionNo": 22,
+    "question": "Which situation best shows the proverb “Don’t bite the hand that feeds you”?",
+    "options": [
+      "Ignoring a friend who helps you daily",
+      "Thanking someone for their kindness",
+      "Buying lunch for a classmate"
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 23,
+    "question": "What does the proverb “To keep the ball rolling” mean?",
+    "options": [
+      "To stop working on something",
+      "To maintain momentum and keep going",
+      "To play a ball game outside"
+    ],
+    "answer": 1
+  }
+]
+
+    }
+  ]
+}
